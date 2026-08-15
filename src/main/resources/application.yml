@@ -3,3 +3,5 @@ spring:
     name: user-management-api
   profiles:
     active: dev
+server:
+  port: 8090
